@@ -1,0 +1,32 @@
+{
+  "player": "opengrant",
+  "wallet": "7ah38Sgu6SGryxhk48webdNvStbMTAwQzrSQbx2CZYit",
+  "cluster": "devnet",
+  "profile": "https://solana.com/quantum/readiness-challenges/u/7ah38Sgu6SGryxhk48webdNvStbMTAwQzrSQbx2CZYit",
+  "firstPass": "2026-12-22T18:45:48Z",
+  "lastPass": "2026-12-22T19:05:23Z",
+  "challenges": [
+    { "id": 1, "slug": "harvest-now", "passedAt": "2026-12-22T18:45:48Z", "score": null, "unit": null, "rank": null,
+      "tx": "5AiuEbszLnPJY1pNACf6UiYgqcvjQrUeVAksFZbXQZSbGvvBrErYM8eV4PLRWEofonFXav4cCPix9VG63JVMSWqi" },
+    { "id": 2, "slug": "first-vector", "passedAt": "2026-12-22T18:54:10Z", "score": 177754, "unit": "CU", "rank": 4 },
+    { "id": 3, "slug": "one-time-vault", "passedAt": "2026-12-22T18:55:24Z", "score": 35400, "unit": "CU", "rank": 4,
+      "program": "89bKmJrJ4zXysLcP8dYSb23sUmAAyehr7miL1wmj7pvA" },
+    { "id": 4, "slug": "falcon-gate", "passedAt": "2026-12-22T18:56:36Z", "score": 173245, "unit": "CU", "rank": 2,
+      "program": "5Db3aAmNcXpqQio9XvssJs5aBdufwNMiZBffJY2ufAZt" },
+    { "id": 5, "slug": "the-heavy-key", "passedAt": "2026-12-22T18:51:32Z", "score": 263617, "unit": "CU", "rank": 1,
+      "program": "2e63CUrx5Dreqhr8t3m98cALFSw3LMGxmPbxGCPmTW4h",
+      "keyAccount": "2J8YkvdkuKJEYuMYWhenmn2EftM9JhtaaHJuAb12aapB" },
+    { "id": 6, "slug": "quantum-swap", "passedAt": "2026-12-22T18:58:31Z", "score": 213348, "unit": "CU", "rank": 2,
+      "tx": "3zuPB3fdk1VUsowvBtPt8paEnGErk83UDV2LniJ4myoBFioiRCHLeVPDAMLKGV8HEh7UT26ndNtWBPpzictLjnyg" },
+    { "id": 7, "slug": "airlock", "passedAt": "2026-12-22T18:59:36Z", "score": 2669, "unit": "bytes", "rank": 2,
+      "multisig": "5EGAvdTy1QfvCuifukBfmUanPobe6QPCjyisv2LtQxeE",
+      "vault": "7tvTUNNfDw157UJ1amVf5K2MmKVJ5DdQBgcqfPsmk4K9" },
+    { "id": 8, "slug": "crypto-agility", "passedAt": "2026-12-22T19:01:12Z", "score": 1158216, "unit": "CU", "rank": 2,
+      "migrationBytes": 2823, "proofBytes": 4007 },
+    { "id": 9, "slug": "sphincs-the-hard-way", "passedAt": "2026-12-22T19:04:09Z", "score": 373277, "unit": "CU", "rank": 2,
+      "program": "CYoJpeLT2VTc7jBnRYWyQ14q8hZgM82HpM79v5vRLT2c" },
+    { "id": 10, "slug": "q-day", "passedAt": "2026-12-22T19:05:23Z", "score": null, "unit": null, "rank": null,
+      "mint": "C5W6nQUZNxsXmdkdLFkYz2VTf5JPi6EU88a59N69JhQ2",
+      "tx": "3ESV1p8Z3et3W4JFe1h8EnuoZ8gbdSfgaSH9NTunwJuykg3La8HMjZZEPA1XCgKBKgd5NGJv8xWQUEdFciShSyiW" }
+  ]
+}
