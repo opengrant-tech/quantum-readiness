@@ -33,6 +33,9 @@ passed on devnet with one builder key (a keypair, no account), 2026-12-22, 18:45
 
 Board ranks are as of the submission (2026-12-22 UTC). Machine-readable: [`results.json`](results.json).
 
+The boards moved as more players submitted — current standing (2026-12-23): **#7** on 3 and 5, **#8** on 4, 7, 8 and 9,
+**#9** on 6, **#13** on 2. The README keeps the submission-time numbers; `results.json` carries both.
+
 Deployed programs (all devnet):
 
 | Challenge | Program id |
