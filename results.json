@@ -55,10 +55,11 @@
       "id": 6,
       "slug": "quantum-swap",
       "passedAt": "2026-12-22T18:58:31Z",
-      "score": 213348,
+      "score": 56641,
       "unit": "CU",
-      "rank": 2,
-      "tx": "3zuPB3fdk1VUsowvBtPt8paEnGErk83UDV2LniJ4myoBFioiRCHLeVPDAMLKGV8HEh7UT26ndNtWBPpzictLjnyg"
+      "rank": 3,
+      "tx": "2H4k7HbKxYJwxms5ZWzEMiWUH6tA6BAeTyhUwPQLmY9Df7dH5qqWFyiZUcmzbVHFvvBTN7VmRe6qswBSkRCSmNwB",
+      "note": "XMSS Vector wallet + own Raydium AMM v4 pool (3-decimal non-wSOL pair, 19-account Initialize2); salt grinded to 13 fifteens; passthrough 18,671 CU (swap 14,764)"
     },
     {
       "id": 7,

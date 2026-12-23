@@ -25,7 +25,7 @@ passed on devnet with one builder key (a keypair, no account), 2026-12-22, 18:45
 | 3 | One-Time Vault | vault program opened by a Winternitz OTS | 35,400 CU | #4 |
 | 4 | Falcon Gate | Falcon-512 signed-intent verifier program | 173,245 CU | #2 |
 | 5 | The Heavy Key | ML-DSA-44 verifier + 20,544-byte prepared key | **263,617 CU** | **#1** |
-| 6 | Quantum Swap | Raydium CPMM swap from a Falcon-512 Vector wallet | 213,348 CU | #2 |
+| 6 | Quantum Swap | Raydium AMM v4 swap from an XMSS Vector wallet on our own 3-decimal pool (salt grinded, 13 fifteens) | 56,641 CU | #3 |
 | 7 | Airlock | 2-of-2 Squads v4 multisig: Falcon-512 + XMSS Vector wallets | 2,669 B | #2 |
 | 8 | Crypto Agility | XMSS → ML-DSA-44 migration on the live multisig | 1,158,216 CU | #2 |
 | 9 | SPHINCS+ the Hard Way | SLH-DSA-SHA2-128s verifier from FIPS 205 | 373,277 CU | #2 |
